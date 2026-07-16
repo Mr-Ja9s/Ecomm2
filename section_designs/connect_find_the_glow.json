@@ -1,0 +1,16 @@
+{
+  "components": [
+    "custom_map",
+    "location_card",
+    "text_cta"
+  ],
+  "description": "Full-bleed map band, min-h-[520px] md:min-h-[640px], py-0, no container. A custom-styled interactive map fills the entire width: styling swaps default map palette for a taupe-and-porcelain warm-neutral scheme \u2014 land is --porcelain, roads are --hairline, water is --greige, all text labels in --taupe sans, all POIs hidden. A single custom marker at the studio location: a 48px circle in --gold with the RADIANTGLOW monogram in --porcelain centered, no shadow. Overlaid on the map bottom-left corner, floating at 32px inset: a small card p-8 on --porcelain with 1px --hairline border, max-w-[360px]. Card contents: eyebrow small-caps FIND THE GLOW with a 40px --gold hairline; H4 serif RADIANTGLOW Studio weight 400; Body in --taupe 118 Perry Street, No. 4 / New York, NY 10014; underlined text CTA Open in Maps in --taupe (hover --gold). Map is keyboard-navigable with visible focus states on the marker; alt-text describes the studio location. NO scroll animation on the map (interactive content). Hover on marker: gently scales 1.08 over 300ms. Mobile: map height reduces to 420px, overlay card moves to bottom center full-width with 16px inset, retaining all fields.",
+  "wordpress_providers": {
+    "contains_form": false,
+    "contains_navmenu": false,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "components": [
+    "split_panel_hero",
+    "text_cta"
+  ],
+  "description": "Full-bleed split-panel hero, 5/7 asymmetric split (image slightly less than half so the narrative dominates), min-h-[86vh], no vertical padding. LEFT 5-col: a warm-lit tall portrait (4:5) of the studio founder in soft daylight, wearing a cream linen apron, hands resting in her lap, looking off-camera. Warm grading, muted saturation. GSAP parallax 0.9x on scroll. RIGHT 7-col: content half on --porcelain with px-12 md:px-24 py-24, vertically centered, left-aligned, max-w-[560px]. Content stack: eyebrow small-caps OUR PHILOSOPHY in --taupe with 40px --gold hairline; H1 Display headline A room built to *listen* first. (weight 300, italic listen), using H1 clamp 2.75-6.5rem; Body Large in --ink (2 paragraphs, max-w-[480px]) RADIANTGLOW began as a small answer to a large problem: appointments that rush the person out of their own skin. We built the opposite. Every service here begins with attention and ends with confidence. What happens in between is craft.; signature Amelia Rose, Founder in Editorial Serif italic weight 300 at 1.25rem in --ink; underlined text CTA Meet the artisans linking to the Team section. Framer Motion mount: content stagger 120ms interval, headline 900ms. Mobile: stacks vertically, portrait on top at 4:5 covering full width, content below with px-6 py-16.",
+  "wordpress_providers": {
+    "contains_form": false,
+    "contains_navmenu": false,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "components": [
+    "split_panel",
+    "seal_motif",
+    "secondary_button"
+  ],
+  "description": "Full-bleed dark-mode punctuation band on --obsidian, min-h-[80vh], split panel 6/6 grid, no container padding, no vertical padding (halves fill height). LEFT 6-col: content half with px-12 md:px-20 py-24, vertically centered, left-aligned. Content: eyebrow small-caps THE SIGNATURE EXPERIENCE in --gold with a 40px --gold hairline beneath, H2 Section headline in --cream Where *timeless* elegance meets modern comfort. (weight 300, italic timeless), Body Large in --cream (opacity 0.85, max-w-[440px]): Every appointment begins with a private consultation and a warm ceramic cup \u2014 because good work is done in quiet rooms with attentive hands., a Secondary Button (outlined 1px --cream, transparent) labeled DISCOVER THE STUDIO. RIGHT 6-col: a flat-lay photograph from directly above \u2014 folded cream towels, three gold-labeled amber apothecary bottles, a small ceramic dish of blush cream, dried eucalyptus \u2014 arranged on --obsidian fabric with warm rim light. In the top-right corner of the flat-lay, the **circular rotating-text seal motif** appears at 96px, stroked 1px --gold, text RADIANTGLOW CRAFTED WITH INTENTION, rotating 60s linear (paused on reduced-motion). GSAP reveal: content stagger (kicker to headline to body to button, 100ms interval, 800ms headline duration); image parallax 0.9x. Mobile: stacks vertically, image on top at 4:5 crop, content below with px-6 py-16, seal drops to 72px.",
+  "wordpress_providers": {
+    "contains_form": false,
+    "contains_navmenu": false,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "components": [
+    "team_grid",
+    "text_cta"
+  ],
+  "description": "Contained band on --porcelain, py-24 md:py-36. Centered header (max-w-[720px] mb-20): eyebrow small-caps THE ARTISANS with --gold hairline; H2 Section headline Hands that have *practiced* their attention. (weight 300, italic practiced); Body Large in --taupe. Below, a 12-column grid of six team members in a 3-column layout (4 cols each), gap 40px column, gap 80px row. Each artisan card: no border, no background \u2014 sits on the porcelain ground. Structure: a tall 4:5 muted editorial portrait (warm-lit, subject looking at a slight angle, not directly at the camera); beneath the portrait mt-6: serif H3 name (Amelia Rose), a 40px --gold hairline mt-3, eyebrow small-caps role in --taupe (FOUNDER MASTER STYLIST), Body in --taupe (max-w-[320px], 2 sentences) \u2014 a personal note on approach or specialty, an underlined text CTA Book with Amelia in --taupe (hover to --gold). NO on-scroll animation on the grid (team content). Hover on portrait: image scales 1.03 inside its crop over 500ms; name shifts from --ink to a subtle warmer ink over 300ms. Keyboard: entire card is a focusable link with 2px --ink focus ring offset 3px. Mobile: grid collapses to 2 columns at tablet, 1 column at mobile with gap-y-16, portraits remain 4:5.",
+  "wordpress_providers": {
+    "contains_form": false,
+    "contains_navmenu": false,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

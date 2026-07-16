@@ -1,0 +1,17 @@
+{
+  "components": [
+    "contact_split",
+    "form",
+    "input_light",
+    "primary_button"
+  ],
+  "description": "Contained band on --porcelain, py-24 md:py-40, container max-width 1280px. 5/7 asymmetric split grid, gap 80px. LEFT 5-col: sticky content (top-32), left-aligned. Stack: eyebrow small-caps LET US LISTEN in --taupe with 40px --gold hairline; H1 Display headline Begin *here*. (weight 300, italic here) at H1 spec; Body Large in --ink (2 sentences): Tell us a little about what you are hoping for. We reply personally within a business day. Below, a small block of studio details with a 1px --hairline divider above: eyebrow THE STUDIO with Body 118 Perry Street, No. 4 / New York, NY 10014 underlined; eyebrow HOURS with Body Tuesday-Saturday 10am-7pm; eyebrow DIRECT with Body underlined phone (212) 555-0140 and email hello at radiantglow. RIGHT 7-col: the inquiry form on a --greige field with p-12 md:p-16. Form uses the light-input variant: bottom-border-only inputs stacked in a single column, 32px between fields. Fields: Name (full-width), Email + Phone (2-col split), Interested Service (select dropdown with the same border treatment), Preferred Date (date field), Message (textarea, 4 rows), a small consent checkbox row, and a --gold Primary Button SEND INQUIRY at the bottom (full-width on mobile, auto-width right-aligned on desktop). Focus on any input: bottom border transitions from --hairline to 1px --gold over 200ms, label above tightens to --ink. Framer Motion reveal on mount: form fields stagger 60ms interval, 400ms each. Mobile: split stacks vertically, LEFT content full-width above the form, form padding reduces to p-8, 2-col field split becomes single column.",
+  "wordpress_providers": {
+    "contains_form": true,
+    "contains_navmenu": false,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

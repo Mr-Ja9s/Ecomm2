@@ -1,0 +1,14 @@
+{
+  "components": [
+    "testimonial_carousel"
+  ],
+  "description": "Contained band on --blush, py-28 md:py-40, centered single-column layout, max-w-[900px]. Above the quote sits a single oversized serif quotation glyph \u2014 a curly opening quote in Editorial Serif at 8rem, weight 300, --gold, line-height 0.6, centered, mb-8. Beneath: the testimonial text in H3 Sub typography (clamp 1.5-2.25rem, weight 300, line-height 1.4) in --ink, centered, italic-free, e.g. I came in wanting a haircut. I left feeling like someone had listened to my whole week. Every visit since has felt like a small deliberate pause in an otherwise busy life. Below the quote, mt-10: a 40px --gold hairline centered, then an eyebrow small-caps in --taupe ELENA M. LOYAL SINCE 2021. Below the primary testimonial, a subtle three-dot pagination in --taupe with the active dot in --gold; arrow controls flank the dots at 60px each side. Framer Motion handles slide transitions: 500ms cross-fade with y+8 on the incoming quote, [0.22,1,0.36,1] easing. Autoplay 8s intervals, pausable on hover, disabled under reduced-motion. Keyboard: left/right arrow keys navigate, dots are focusable buttons. Mobile: quote reduces to clamp floor, quotation glyph to 6rem, arrows tuck under dots as a single row.",
+  "wordpress_providers": {
+    "contains_form": false,
+    "contains_navmenu": false,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

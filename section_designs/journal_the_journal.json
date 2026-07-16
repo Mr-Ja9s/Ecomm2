@@ -1,0 +1,15 @@
+{
+  "components": [
+    "editorial_hero",
+    "filter_tags"
+  ],
+  "description": "Contained typographic hero on --porcelain, py-32 md:py-48, centered single-column, max-w-[880px]. No imagery \u2014 the type carries the moment. Stack: eyebrow small-caps THE JOURNAL in --taupe with the 40px --gold hairline flourish beneath; H1 Display headline Notes on beauty, *quietly* kept. (weight 300, italic quietly) \u2014 full H1 spec, mb-8; Body Large in --taupe (max-w-[620px]) Skincare science, styling ideas, ingredient thinking, and the small rituals we return to \u2014 written by our artisans, published as we finish them. Below the copy, a 1px --hairline rule at max-w-[120px] centered, mt-14. Beneath, a single horizontal row of five filter tags rendered as small-caps eyebrow badges inside 1px --hairline boxes (All Skincare Hair Wellness Studio Life), the active All with 1px --gold border and --gold text. GSAP ScrollTrigger reveal: kicker to headline to body to filters stagger, 100ms interval, 800ms headline duration. Hover on filter: border transitions to --gold over 250ms. Mobile: filters wrap to two rows centered, py-24, headline retains dramatic scale, side padding px-6.",
+  "wordpress_providers": {
+    "contains_form": false,
+    "contains_navmenu": false,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

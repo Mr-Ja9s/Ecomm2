@@ -1,0 +1,15 @@
+{
+  "components": [
+    "partner_logos",
+    "text_cta"
+  ],
+  "description": "Contained trust band on --greige, py-24 md:py-32, centered single-column layout, max-w-[1080px]. Header block mb-16: eyebrow small-caps THE GOLD STANDARD in --taupe with the 40px --gold hairline flourish beneath (centered); H2 Section headline The *houses* we keep company with. (weight 300, italic houses); Body Large in --taupe (max-w-[600px]) Every product on our shelves has been chosen for what it does \u2014 and what it refuses to do. Below the header, a single horizontal row of six partner wordmarks laid out on a 12-column grid (2-col each), gap 40px, vertically centered at 48px logo height. Logos rendered in a desaturated warm-taupe --taupe at 60% opacity \u2014 no color, no shadows, no cards. A 1px --hairline runs full-width above and below the logo row, py-12 inside those rules. Below, a small centered underlined text CTA The full ingredient philosophy in --taupe. NO on-scroll animation on the logos (partner content). Hover on a logo: opacity transitions from 60% to 100% and warm-taupe transitions to --ink over 300ms. Mobile: logo grid becomes 3 columns by 2 rows, gap 32px, logos at 36px height, hairline rules remain.",
+  "wordpress_providers": {
+    "contains_form": false,
+    "contains_navmenu": false,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "components": [
+    "header",
+    "mega_menu",
+    "mobile_drawer"
+  ],
+  "description": "Fixed sticky header stacked in three tiers, all light-on-light. Top tier: a slim 32px --oxblood utility strip carrying a single rotating promo line in --cream eyebrow small-caps (COMPLIMENTARY CONSULTATION WITH ANY FIRST BOOKING) centered, with tiny arrow controls at right. Main tier: 76px tall on --porcelain with a 1px --hairline bottom border, container max-width 1360px, px-8. Layout is a 3-12 grid split into LEFT (wordmark, 3 cols) \u2014 the RADIANTGLOW logo mark in --ink at 22px letter-spaced 0.14em; CENTER (nav, 6 cols) \u2014 horizontal row of five sans category links (Rituals, Sanctuary, Journal, Gifting, Connect) in Body typography at 0.9375rem, tracking 0.06em, 40px apart, each with an invisible 1px --gold underline that draws in on hover over 250ms; RIGHT (action, 3 cols) \u2014 a small BOOK Primary Button in --gold with px-6 py-3. Header stays dark-on-light over every section \u2014 never inverts. Hover on a nav category opens a full-width mega panel (Framer Motion, 350ms fade+y-8) on --porcelain with a 1px --hairline bottom border: LEFT 5-col grouped text-link columns under quiet small-caps headings (Hair, Skin, Body, Nails); RIGHT 7-col two large image cards on --sand with serif H4 labels (Signature Facials, Bridal Styling). Mobile: collapses at 900px to wordmark + hamburger; drawer slides in from right at 400ms, mostly-text with the same category groups stacked, Book CTA pinned to the bottom. Reduced-motion disables promo rotation and panel motion; keyboard: Esc closes, focus trap inside panel, visible 2px --ink focus ring on all links.",
+  "wordpress_providers": {
+    "contains_form": false,
+    "contains_navmenu": true,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

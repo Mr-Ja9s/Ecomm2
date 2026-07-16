@@ -1,0 +1,17 @@
+{
+  "components": [
+    "footer",
+    "wordmark_motif",
+    "input_light",
+    "primary_button"
+  ],
+  "description": "Footer on --porcelain, structured in two zones. TOP ZONE py-20 md:py-24 with a 12-column grid: LEFT 4-col \u2014 an eyebrow small-caps THE STUDIO, address across two lines in Body (118 Perry Street, No. 4 / New York, NY 10014), hours (Tue-Sat 10am-7pm), phone underlined; CENTER-LEFT 2-col \u2014 RITUALS small-caps heading + column of sans links (Hair, Skin, Body, Nails, Gifting); CENTER-RIGHT 2-col \u2014 STUDIO small-caps heading + links (About, Team, Journal, Careers); RIGHT 4-col \u2014 INNER CIRCLE small-caps heading, one-line invitation in Body, an inline email input (light input variant, bottom-border only, placeholder your email), a --gold Primary Button JOIN inline to its right. A 1px --hairline divider spans full-width beneath. BOTTOM ZONE py-16: the **oversized display-serif wordmark motif** \u2014 RADIANTGLOW in Editorial Serif weight 300, clamp(4rem, 18vw, 20rem), tracking -0.02em, --ink, centered, cropped so the bottom 15% bleeds off the page edge (overflow hidden on the section, negative bottom margin on the wordmark). Below the wordmark, a slim 24px band with copyright 2025 RADIANTGLOW left, three social text links (Instagram Pinterest Journal) right, both in Caption --taupe. GSAP: wordmark fades and rises 24px over 900ms on enter. Mobile: link columns stack to 2x2 with gap-y-10, email input becomes full-width with button below, wordmark scales to clamp(3.5rem, 24vw, 8rem) still bleeding off bottom.",
+  "wordpress_providers": {
+    "contains_form": true,
+    "contains_navmenu": true,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

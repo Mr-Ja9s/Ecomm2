@@ -1,0 +1,16 @@
+{
+  "components": [
+    "horizontal_card_row",
+    "editorial_product_card",
+    "text_cta"
+  ],
+  "description": "Contained band on --porcelain, py-24 md:py-36. Header block is centered single-column, max-w-[760px], mb-16: eyebrow small-caps CURATED RITUALS with the 40px --gold hairline flourish beneath it; H2 Section headline Four ways to *belong* to your own reflection. (weight 300, italicized belong); Body Large in --taupe. Below the header, a horizontally scrollable card row breaks OUT of the container to the full viewport width with a pl-[calc((100vw-1360px)/2+2rem)] inset so the first card aligns with the container. Row contains 4 Editorial Product Cards, each w-[380px] h-[520px] flex-shrink-0, gap 24px. Card 1 sits on --sand (Hair), Card 2 on --blush (Skin), Card 3 on --greige (Body), Card 4 on a deeper --sand variant (Nails). Each card: p-8, top 60%: a warm-lit lifestyle image centered; bottom 40%: eyebrow small-caps (01 \u2014 HAIR), serif H4 title (Styling and Colour), one-line taupe caption, underlined text CTA Explore rituals. Right below the row, two arrow buttons (circular 44px, 1px --ink border) for desktop scroll, with an aria-live count. NO on-scroll animation on the cards themselves (category content). Hover: image scales 1.03 over 500ms; underline draws in gold. Mobile: cards become w-[80vw], native touch scroll, arrows hide, header aligns left with reduced margins.",
+  "wordpress_providers": {
+    "contains_form": false,
+    "contains_navmenu": false,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

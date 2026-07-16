@@ -1,0 +1,15 @@
+{
+  "components": [
+    "editorial_hero",
+    "text_cta"
+  ],
+  "description": "Contained typographic hero on --greige, py-32 md:py-48, centered single-column, max-w-[880px]. No imagery \u2014 the type is the hero. Stack: eyebrow small-caps THE COMPLETE MENU in --taupe with the 40px --gold hairline flourish beneath; H1 Display headline The *Rituals*. (weight 300, italic Rituals) \u2014 using full H1 Display spec, mb-8; Body Large in --taupe (max-w-[620px]) Every service begins the same way: a private conversation, a warm cup, and time to arrive. What follows is shaped entirely to you. Beneath the copy, a thin 1px --hairline horizontal rule spans a max-w-[120px] centered, mt-14. Below the rule, four small-caps category anchors laid out in a single horizontal row on desktop (Hair Skin Body Nails), separated by a tiny --gold dot, each a jump-link with an underline draw on hover. GSAP ScrollTrigger reveal: kicker to headline to body to anchors stagger, 100ms interval, 800ms headline duration. Mobile: py-24, anchors wrap to two rows of two centered, headline retains dramatic scale, side padding reduces to px-6.",
+  "wordpress_providers": {
+    "contains_form": false,
+    "contains_navmenu": false,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

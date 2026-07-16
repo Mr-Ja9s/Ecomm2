@@ -1,0 +1,15 @@
+{
+  "components": [
+    "hero_fullbleed",
+    "primary_button"
+  ],
+  "description": "Full-bleed hero, min-h-[92vh], py-0, no container padding. Background is a single edge-to-edge lifestyle photograph: a woman in soft window light, robed in cream, receiving a scalp treatment \u2014 warm-lit, slightly out of focus toward the edges, muted blush/taupe grading. A soft radial --ink at 25% scrim sits behind the type block for AA contrast. Layout is a centered single-column type stack, max-w-[720px], horizontally and vertically centered, aligned centrally. Stack order from top: (1) Eyebrow small-caps A BOUTIQUE BEAUTY SANCTUARY in --cream with a 40px --gold hairline flourish centered beneath it; (2) H1 Display headline The Art of the *Glow* in --porcelain, the word Glow italicized \u2014 using H1 Display spec (clamp 2.75-6.5rem, weight 300, tracking -0.01em, line-height 1.02); (3) Body Large subhead in --cream (max-w-[520px]): Personalized hair, skin, body, and nail rituals \u2014 attended with quietness, taste, and the finest materials.; (4) A single --gold Primary Button BOOK A CONSULTATION centered below with 32px of space. GSAP ScrollTrigger applies 0.85x parallax on the image. Framer Motion mount stagger: kicker to headline to subhead to button at 120ms intervals, headline scales 1.02 to 1 over 900ms. Reduced-motion: instant fade, no parallax. Mobile: image reframes to portrait crop, hero shortens to min-h-[86vh], type stack retains its dramatic serif-to-sans scale contrast (H1 does not flatten), CTA stays full-visible above fold.",
+  "wordpress_providers": {
+    "contains_form": false,
+    "contains_navmenu": false,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

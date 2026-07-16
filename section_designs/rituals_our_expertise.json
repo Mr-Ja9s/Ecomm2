@@ -1,0 +1,16 @@
+{
+  "components": [
+    "service_list",
+    "accordion",
+    "text_cta"
+  ],
+  "description": "Contained band on --porcelain, py-24 md:py-36, container max-width 1200px. Four subsections (Hair, Skin, Body, Nails) stacked vertically with space-y-24, each preceded by an anchor id. Each subsection uses a 4/8 asymmetric split grid: LEFT 4-col sticky-on-scroll (top-32) \u2014 eyebrow small-caps (01 \u2014 HAIR), H2 serif category title Hair *Rituals*. (italic accent word), Body in --taupe describing the philosophy of the discipline in two sentences, a single 40px --gold hairline. RIGHT 8-col \u2014 a list of individual services rendered as accordion rows on a 1px --hairline divider system: each row py-6, closed state shows serif H4 service name left (The Signature Cut and Style), Caption --taupe duration middle (75 min), Body price right ($185), with a thin plus icon on the far right; open state expands to reveal Body Large description in --taupe and a text CTA Book this ritual with underline draw. Between subsections, a full-width 1px --hairline rule. NO on-scroll animation on service items (structured content); accordion open/close animates height auto over 400ms [0.22,1,0.36,1], plus rotates to times over 250ms. Hover on row: background transitions to --greige at 30% over 200ms. Mobile: sticky left disables, category header stacks above the list, accordion rows compress prices to a second line under the title.",
+  "wordpress_providers": {
+    "contains_form": false,
+    "contains_navmenu": false,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

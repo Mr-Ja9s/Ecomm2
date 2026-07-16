@@ -1,0 +1,16 @@
+{
+  "components": [
+    "newsletter_dark",
+    "input_dark",
+    "primary_button"
+  ],
+  "description": "Full-bleed dark-mode newsletter band on --obsidian, py-28 md:py-40, contained content at max-w-[820px] centered. Layout: centered single column, all left-off-center at wider widths, fully centered at mobile. Stack: eyebrow small-caps THE INNER CIRCLE in --gold with the 40px --gold hairline flourish beneath (centered); H2 Section headline in --cream Stay *radiant* between visits. (weight 300, italic radiant); Body Large in --cream opacity 0.85 (max-w-[560px] centered) Seasonal beauty notes, occasional invitations, and the small ideas our artisans return to. A few sends a season \u2014 nothing more. Below the copy mt-12: a horizontal form row on desktop \u2014 dark-input variant, bottom-border only in hsl(30 10% 40%), placeholder your email in --cream at 60% opacity, full-width flex-1 input; to its right, a --gold Primary Button JOIN THE CIRCLE. Beneath the form, a tiny Caption in --cream opacity 0.6 We keep your details private. Unsubscribe anytime. Focus on input: border transitions to --gold over 200ms. GSAP ScrollTrigger reveal: kicker to headline to body to form stagger, 100ms interval, 800ms headline. Mobile: form stacks \u2014 input full-width above, button full-width below with 12px gap, headline retains scale contrast.",
+  "wordpress_providers": {
+    "contains_form": true,
+    "contains_navmenu": false,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

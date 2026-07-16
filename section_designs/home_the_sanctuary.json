@@ -1,0 +1,15 @@
+{
+  "components": [
+    "gallery_mosaic",
+    "text_cta"
+  ],
+  "description": "Contained band on --porcelain, py-24 md:py-36. Centered header block (max-w-[720px] mb-16): eyebrow small-caps THE SANCTUARY with --gold hairline; H2 Section headline Rooms that *breathe* alongside you. (weight 300, italic breathe); one-line taupe caption. Below, a 12-column asymmetric editorial gallery mosaic that breaks the container to max-w-[1560px] for the mosaic only, gap 16px. Six images in rhythmic sizes: (A) 5-col by 520px tall \u2014 treatment room in warm morning light; (B) 4-col by 380px \u2014 close-up of hands cradling a ceramic bowl; (C) 3-col by 380px \u2014 a shelf of gold-labeled products; (D) 3-col by 440px \u2014 the reception blush velvet chaise; (E) 4-col by 440px \u2014 an aerial pedicure basin with rose petals; (F) 5-col by 380px \u2014 floor-to-ceiling window with linen drape. Each image sits inside a fixed square-cornered crop, no borders, no captions (silence is the point). GSAP ScrollTrigger stagger on entry: each image fades in with y+16 over 700ms at 80ms intervals. Hover: image scales 1.03 inside its crop over 600ms. Below mosaic, a single centered text CTA View the full lookbook with underlined --taupe text (hover shifts to --gold). Mobile: mosaic collapses to a 2-column grid preserving image sizes at scaled heights (220-320px), text CTA remains centered.",
+  "wordpress_providers": {
+    "contains_form": false,
+    "contains_navmenu": false,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "components": [
+    "cta_band",
+    "primary_button",
+    "text_cta"
+  ],
+  "description": "Contained CTA band on --blush, py-32 md:py-44, centered single-column, max-w-[720px], everything centered. Stack: eyebrow small-caps BEGIN YOUR TRANSFORMATION in --taupe with the 40px --gold hairline flourish beneath; H2 Section headline in --ink Some rituals are best *shared* with someone who listens. (weight 300, italic shared) \u2014 clamp 2-4.25rem, tracking -0.005em, line-height 1.08; Body Large in --taupe (max-w-[520px]) Book a private consultation and we will design an experience shaped entirely to you.; a stacked pair of actions \u2014 Primary Button BOOK A CONSULTATION in --gold above, and beneath it an underlined text CTA Or call the studio (212) 555-0140 in --taupe (hover to --gold). GSAP ScrollTrigger reveal: eyebrow to headline to body to buttons stagger, 100ms interval, headline 800ms. No parallax (contained band). Hover on primary: gold darkens to hsl(38 48% 46%), letter-spacing +0.02em over 250ms. Mobile: type stack retains scale contrast, buttons stay stacked with 20px vertical gap, py-24.",
+  "wordpress_providers": {
+    "contains_form": false,
+    "contains_navmenu": false,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

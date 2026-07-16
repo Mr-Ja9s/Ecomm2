@@ -1,0 +1,17 @@
+{
+  "components": [
+    "featured_post",
+    "post_grid",
+    "pagination",
+    "text_cta"
+  ],
+  "description": "Contained band on --porcelain, py-16 md:py-24, container max-width 1200px. Layout: a mixed rhythm grid. TOP ROW is a single 12-col featured post: 6/6 split \u2014 LEFT 6-col is a wide 4:5 seasonal photograph on --greige (warm-lit editorial shot); RIGHT 6-col is a content block, px-8 md:px-12, vertically centered: eyebrow small-caps category (SKINCARE), serif H2 title The quiet science of *layering* your evening ritual. (weight 300, italic accent), Body in --taupe two-sentence dek, a Caption line with author and date (Amelia Rose March 12), an underlined text CTA Read the essay. Below the featured, a 1px --hairline full-width my-16. BOTTOM GRID: 3-column standard grid (4 cols each) of six recent posts, gap 40px column, gap 64px row. Each post: 4:5 muted photograph on --greige or --sand, then mt-6 eyebrow small-caps category, serif H4 title (2 lines max), Caption --taupe date, underlined text CTA Read more. NO on-scroll animation on the posts (blog content). Hover: image scales 1.03 inside crop over 500ms; title color shifts warmer over 300ms; underline draws in --gold. Pagination beneath the grid: numbered pages in eyebrow small-caps, active page underlined in --gold, previous/next arrows. Mobile: featured post stacks vertically; grid collapses to single column at 720px with gap-y-12.",
+  "wordpress_providers": {
+    "contains_form": false,
+    "contains_navmenu": false,
+    "contains_blog_posts": true,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}

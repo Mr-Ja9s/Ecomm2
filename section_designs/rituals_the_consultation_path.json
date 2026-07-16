@@ -1,0 +1,15 @@
+{
+  "components": [
+    "process_steps",
+    "seal_motif"
+  ],
+  "description": "Full-bleed dark-mode band on --obsidian, py-32 md:py-44, contained content inside at max-w-[1200px]. Header block centered (max-w-[720px] mb-20): eyebrow small-caps THE CONSULTATION PATH in --gold with --gold hairline; H2 Section headline in --cream How we *begin* every appointment. (weight 300, italic begin). Below, a 3-column grid (12-col split as 4/4/4), gap 40px, with a subtle 1px --gold horizontal hairline behind the columns at the top midline of each card (acting as a shared journey rail). Each column contains: (1) a light-serif number (I, II, III) in Editorial Serif weight 300 at clamp(3rem, 5vw, 4.5rem) in --gold, centered; (2) a 40px --gold hairline beneath the numeral; (3) H4 serif title in --cream (Arrive and Rest, Consult and Design, Ritual and Return); (4) Body in --cream opacity 0.8 (max-w-[280px] centered) describing the step in two sentences. Step III card carries the **circular rotating-text seal motif** at 72px placed above the numeral, stroked 1px --gold, text RADIANTGLOW YOUR RITUAL AWAITS, 60s rotation (paused on reduced-motion) \u2014 the second and final use of the seal. GSAP reveal: rail hairline draws left to right over 900ms, then each column staggers in with y+16 and opacity, 200ms apart, 600ms each. Mobile: grid stacks to single column, rail becomes a vertical hairline running down the center, numerals still large, seal reduces to 60px.",
+  "wordpress_providers": {
+    "contains_form": false,
+    "contains_navmenu": false,
+    "contains_blog_posts": false,
+    "contains_ecommerce_tags": false,
+    "contains_ecommerce_products": false,
+    "contains_ecommerce_categories": false
+  }
+}
